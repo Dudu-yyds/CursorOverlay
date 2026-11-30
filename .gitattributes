@@ -1,0 +1,11 @@
+# 一律以 LF 存库，避免 Windows 下 CRLF 转换造成无意义的整文件 diff
+* text=auto eol=lf
+
+# Windows 批处理必须是 CRLF，否则某些 cmd 版本解析异常
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 二进制资源不做换行转换
+*.png binary
+*.ico binary
+*.exe binary
