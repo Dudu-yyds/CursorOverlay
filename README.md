@@ -4,6 +4,16 @@
 
 > 用 Go + Win32 API 写成，**零第三方依赖**，编译产物是**单文件绿色 exe**（约 2 MB），免安装。
 
+<p align="left">
+  <a href="https://github.com/Dudu-yyds/CursorOverlay/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/Dudu-yyds/CursorOverlay?label=release&color=success"></a>
+  <img alt="platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0078D4">
+  <a href="https://github.com/Dudu-yyds/CursorOverlay/actions/workflows/build.yml"><img alt="build" src="https://img.shields.io/github/actions/workflow/status/Dudu-yyds/CursorOverlay/build.yml?label=build"></a>
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/Dudu-yyds/CursorOverlay?color=blue"></a>
+  <img alt="size" src="https://img.shields.io/badge/exe-2.16%20MB-brightgreen">
+</p>
+
+**[⬇ 下载最新版](https://github.com/Dudu-yyds/CursorOverlay/releases/latest)** · 单文件绿色版，Windows 10 / 11 x64，无需安装
+
 <p align="center">
   <img src="docs/settings-cross.png" width="45%" alt="十字准星模式设置面板">
   &nbsp;&nbsp;
@@ -42,7 +52,10 @@
 
 ### 方式一：直接运行（推荐）
 
-从 [Releases](../../releases) 下载 `CursorOverlay.exe`，放到任意文件夹双击运行即可（绿色免安装）。
+到 **[Releases](https://github.com/Dudu-yyds/CursorOverlay/releases/latest)** 下载
+`CursorOverlay-v4.0-windows-amd64.exe`，放到任意文件夹双击运行即可（**绿色免安装，不需要 Go / .NET**）。
+
+> 建议放到固定位置（如 `D:\Tools\CursorOverlay\`），因为开机自启记录的是 exe 的绝对路径，挪动后需重新勾选一次。
 
 程序静默启动，不占任务栏，只在系统托盘（右下角通知区域，可能需要点 `^` 展开）留一个圆环图标。
 
