@@ -1,0 +1,20 @@
+# 编译产物（用 build.bat 自行生成，或从 Releases 下载）
+CursorOverlay.exe
+*.exe
+*.dll
+
+# Go 构建/测试产物
+*.test
+*.out
+/src/cursoroverlay
+
+# 编辑器 / 临时文件
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# 构建时可能出现的清单临时文件
+CursorOverlay.manifest
